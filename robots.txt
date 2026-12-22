@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a01024439400-png.github.io/damul-farm/sitemap.xml
